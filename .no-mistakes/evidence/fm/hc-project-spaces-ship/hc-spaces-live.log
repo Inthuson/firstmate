@@ -1,0 +1,41 @@
+lab core session fm-hclab-spaces-95472-9387 ready (server pid 95669)
+hometag=firstmate-6e898b1d session=fm-hclab-spaces-95472-9387
+== S1 default (no config/hc-spaces)
+{"address":"t1","cwd":"/private/var/folders/2q/kn7m3dcd1xqgmwwd_mrywd2m0000gn/T/fm-hc-spaces-live.jyTXWp/projects/alpha","labels":{"firstmate.home":"firstmate-6e898b1d","firstmate.task":"fm-def","herdr.space":"fm-firstmate-6e898b1d","herdr.tab":"firstmate-6e898b1d-fm-def"}}
+herdr.space=fm-firstmate-6e898b1d
+ok - S1
+== S2 explicit home
+herdr.space=fm-firstmate-6e898b1d
+ok - S2
+== S3 project mode, alpha + 'My Proj' + 'My-Proj'
+alpha=fm-firstmate-6e898b1d-alpha-8ed3f6ad
+My Proj=fm-firstmate-6e898b1d-My-Proj-87f66ddd
+My-Proj=fm-firstmate-6e898b1d-My-Proj-e0b656d0
+alpha(2nd task)=fm-firstmate-6e898b1d-alpha-8ed3f6ad
+ok - S3
+== S4 typo refused, no terminal created
+refusal: error: config/hc-spaces holds 'projet'; expected 'home' or 'project'
+ok - S4
+== S5 two value lines refused
+refusal: error: config/hc-spaces holds 'home
+project'; expected 'home' or 'project'
+ok - S5
+== S6 FM_HC_SPACE pins over config
+herdr.space=pinned-space
+ok - S6
+== S7 live tasks not migrated after switching back to home
+fm-a still herdr.space=fm-firstmate-6e898b1d-alpha-8ed3f6ad
+ok - S7
+== S8 hc-spaces not in secondmate inheritance
+config/crew-dispatch.json config/dispatch-never-send config/crew-harness config/backlog-backend config/backend config/herdr-presentation-spaces config/herdr-project-groups config/startup-memory-budget config/trace-context config/launch-env-allowlist config/claude-permission-mode config/codex-approval-mode config/lavish-axi-host config/t3code-instances config/keep-ai-trailers config/supervision-host-off config/firstmate-role data/captain-shared.md 
+ok - S8
+FM_TEST_COMPLETE
+fm-hc-lab: FLEET-STATE TRIPWIRE FAILED: real herdr-core state changed during lab work
+fm-hc-lab: before: 27 files; after: 28 files
+6a7
+> ~/.local/state/herdr-core/default/execs/46444786869152-c4c0ff23bc0c23abb099fdd79f824561 27996035 1796845125 0
+28c29
+< ~/.local/state/herdr-core/default/terminals.json 27995741 1796845106 36455
+---
+> ~/.local/state/herdr-core/default/terminals.json 27995930 1796845122 36446
+teardown rc=1
