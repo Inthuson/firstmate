@@ -1,0 +1,7 @@
+Herdr Core 0.1.23 and Herdr.app 0.1.21 ran in an isolated fm-hclab-spaces session.
+Native app ls reported distinct My Proj, My-Proj and Beta spaces, and a second home had its own My Proj space.
+The default home space retained three tabs.
+For the native view, the synthetic /wt/2 directory was replaced with a real git worktree at /wt/3/My Proj and terminal t5 was moved there.
+The app updated its automatic name to My Proj.
+Screenshot captured with herdr-app shot and inspected: project names visible, no error overlay.
+macOS CGPreflightScreenCaptureAccess=false; built-in capture succeeded without that permission.

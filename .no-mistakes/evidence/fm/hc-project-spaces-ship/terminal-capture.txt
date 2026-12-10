@@ -1,0 +1,3 @@
+inthuson@Inthusons-Mac-mini:{run-worktree}/.v/lab/projects/My Proj/ > printf "LIVE_STEERING_OK\n"
+LIVE_STEERING_OK
+inthuson@Inthusons-Mac-mini:{run-worktree}/.v/lab/projects/My Proj/ >

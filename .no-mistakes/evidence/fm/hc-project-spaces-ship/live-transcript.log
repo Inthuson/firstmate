@@ -1,0 +1,11 @@
+lab core session fm-hclab-spaces ready (server pid 77061)
+fm-hclab-spacesDEFAULT absent/home/empty -> fm-firstmate-ebd09917 (t1 t2 t3)
+PROJECT My Proj -> fm-firstmate-ebd09917-My-Proj-87f66ddd (t4 t5); My-Proj -> fm-firstmate-ebd09917-My-Proj-e0b656d0 (t6); Beta -> fm-firstmate-ebd09917-Beta-70339031 (t7)
+OTHER_HOME fm-firstmate-0bd7c579-My-Proj-87f66ddd (t8)
+error: config/hc-spaces holds 'per-project'; expected 'home' or 'project'
+error: config/hc-spaces holds 'home
+project'; expected 'home' or 'project'
+CONFIG malformed refused with 8 terminals unchanged; override -> manual-pinned (t9)
+{"error":{"hint":"see `hc ls --all`","kind":"not_found","message":"no terminal \"t4\""}}
+LIFECYCLE setting switch preserved labels; steering worked; changed presentation label did not prevent capture or close
+FINAL_EXIT=0

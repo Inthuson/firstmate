@@ -1,0 +1,187 @@
+{
+  "spaces": [
+    {
+      "id": "fm-firstmate-ebd09917",
+      "name": "Beta",
+      "folder": "{run-worktree}/.v/lab/projects/Beta",
+      "machine": null,
+      "active": true,
+      "tabs": [
+        {
+          "id": "firstmate-ebd09917-fm-default",
+          "name": "1",
+          "active": true,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t1",
+              "pane": "adopt:p:t1",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        },
+        {
+          "id": "firstmate-ebd09917-fm-home",
+          "name": "2",
+          "active": false,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t2",
+              "pane": "adopt:p:t2",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        },
+        {
+          "id": "firstmate-ebd09917-fm-empty",
+          "name": "3",
+          "active": false,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t3",
+              "pane": "adopt:p:t3",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-firstmate-ebd09917-My-Proj-87f66ddd",
+      "name": "My Proj",
+      "folder": "{run-worktree}/.v/lab/wt/2",
+      "machine": null,
+      "active": false,
+      "tabs": [
+        {
+          "id": "firstmate-ebd09917-fm-space2",
+          "name": "1",
+          "active": true,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t5",
+              "pane": "adopt:p:t5",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-firstmate-ebd09917-My-Proj-e0b656d0",
+      "name": "My-Proj",
+      "folder": "{run-worktree}/.v/lab/projects/My-Proj",
+      "machine": null,
+      "active": false,
+      "tabs": [
+        {
+          "id": "firstmate-ebd09917-fm-dash",
+          "name": "1",
+          "active": true,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t6",
+              "pane": "adopt:p:t6",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-firstmate-ebd09917-Beta-70339031",
+      "name": "Beta",
+      "folder": "{run-worktree}/.v/lab/projects/Beta",
+      "machine": null,
+      "active": false,
+      "tabs": [
+        {
+          "id": "firstmate-ebd09917-fm-beta",
+          "name": "1",
+          "active": true,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t7",
+              "pane": "adopt:p:t7",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-firstmate-0bd7c579-My-Proj-87f66ddd",
+      "name": "My Proj",
+      "folder": "{run-worktree}/.v/lab/projects/My Proj",
+      "machine": null,
+      "active": false,
+      "tabs": [
+        {
+          "id": "firstmate-0bd7c579-fm-other",
+          "name": "1",
+          "active": true,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t8",
+              "pane": "adopt:p:t8",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-pinned",
+      "name": "Beta",
+      "folder": "{run-worktree}/.v/lab/projects/Beta",
+      "machine": null,
+      "active": false,
+      "tabs": [
+        {
+          "id": "firstmate-ebd09917-fm-pinned",
+          "name": "1",
+          "active": true,
+          "settled": false,
+          "terminals": [
+            {
+              "terminal": "t9",
+              "pane": "adopt:p:t9",
+              "status": null,
+              "app": null,
+              "name": null,
+              "sub_agents": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recent": []
+}
